@@ -1,0 +1,14 @@
+Name, Cost Per Image (1024x1024) (USD),Cost Per Megapixel (USD),p90 Latency (s)
+bria/text-to-image/3.2,0.04,-,10.68
+chatgpt,-,-,116.02
+fal-ai/bytedance/seedream/v4/text-to-image,0.03,-,21.26
+fal-ai/flux/srpo,0.025,0.025,1.42
+fal-ai/flux-pro/v1.1-ultra,0.06,-,10.60
+fal-ai/hunyuan-image/v3/text-to-image,0.1,0.1,13.63
+fal-ai/imagen4/preview,0.04,-,9.53
+fal-ai/nano-banana,0.039,-,13.50
+fal-ai/recraft/v3/text-to-image,0.04,-,7.68
+fal-ai/wan/v2.2-a14b/text-to-image,0.025,-,5.44
+fal-ai/wan-25-preview/text-to-image,0.05,-,20.17
+grok,-,-,14.62
+local-wan2.2,0.038,0.038,73.00
